@@ -16,7 +16,7 @@ bring to it, written out in full in [**quake-watch**](https://github.com/Muhamma
 | App | Platform | Role |
 |---|---|---|
 | [Super Stars by Petrolube](https://play.google.com/store/apps/details?id=com.scraperrs.petrominstars) | Flutter — iOS & Android | Sole developer. Loyalty platform: QR invoice scanning, four-tier progression, rewards store, campaigns. ~42k lines, 13 feature modules. |
-| Super Rangers | Flutter — iOS & Android | Primary developer. Field operations: route planning, shop visits, proof-of-delivery capture. ~33k lines, Bitbucket CI/CD with staged Play rollout. |
+| [Super Rangers](https://play.google.com/store/apps/details?id=com.scraperrs.superrangers) | Flutter — iOS & Android | Primary developer. Field operations: route planning, shop visits, proof-of-delivery capture. ~33k lines, Bitbucket CI/CD with staged Play rollout. |
 | [Centropix](https://play.google.com/store/apps/details?id=com.centropix.centropixapp) | Android | 5,000+ installs. |
 | [AQUADAR](https://play.google.com/store/apps/details?id=com.aquadar.waterpurification) | iOS & Android | Water filtration product app. |
 | [Learnicity](https://play.google.com/store/apps/details?id=com.learnicity) | Android | Learning app. |
